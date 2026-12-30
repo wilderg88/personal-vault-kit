@@ -8,7 +8,7 @@ SETUP.md does this step for you: it copies anything already in that memory file 
 
 There is no separate memory layer here. The single source of truth is the Obsidian vault, located at:
 
-    [FILL IN: full vault path, the same one in VAULT-INDEX.md "Vault location"]
+    PUT THE FULL VAULT PATH HERE
 
 Read the vault from there at the start of every session. Sources of truth, in load order:
 - AGENTS.md (in the kit folder, NOT in the vault): who the assistant is, the startup steps and the rules that can't lapse.

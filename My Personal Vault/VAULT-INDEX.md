@@ -9,29 +9,28 @@ Read this file at the start of every conversation. It has two jobs: **who I am a
 
 (Based on the AI Memory Vault by Jared Rhodenizer, github.com/jaredrhod/ai-memory-vault, CC BY-SA 4.0.)
 
-(**AI:** if any [FILL IN: ...] markers remain, this vault isn't set up yet. Offer to interview the owner, one topic at a time, in plain words. Explain in one line why each section helps, make clear every section is optional, and never press. Write their answers in the first person, as if they wrote it, delete sections they skip, and delete this block and every other note in brackets when done.)
+(**AI:** "(not told yet)" is a normal gap. Work around it, or ask for that one fact when a task needs it. The full set of questions is the Job note [[Ask me the questions]]; it starts only when I say so.)
 
 ---
 
 ## Vault location
 
-This vault lives at `[FILL IN: full path to the My Personal Vault folder]`. This line is the single source of truth for the path. The same path is written in AGENTS.md and Claude's MEMORY.md pointer; if the vault moves, update all of them in the same pass. If you use the Claude desktop app or another AI, point it at this folder and tell it "my vault is here".
+This vault lives at `not set yet`. This line is the single source of truth for the path. The same path is written in AGENTS.md and Claude's MEMORY.md pointer; if the vault moves, update all of them in the same pass. If you use the Claude desktop app or another AI, point it at this folder and tell it "my vault is here".
 
 ---
 
 ## Who I Am
 
-[FILL IN: your name, a few lines about you, where you live if you want to share it. First person.]
+(not told yet)
 
 ## My Life Right Now
 
-[FILL IN: what a normal week looks like: work or study, home, the people you spend time with, the tools you already use (calendar, email, notes app).]
-- **Status:** [FILL IN: e.g. busy, settling in, between jobs]
+(not told yet)
+- **Status:** (not told yet)
 
 ## Key People
 
-[FILL IN: one line per important person: family, close friends, doctors, neighbours. Keep private details out; no account numbers.]
-- **[[Name]]**: [FILL IN: who they are to me]
+(not told yet)
 
 ## Vault Structure
 
@@ -85,15 +84,15 @@ My decisions, preferences and rules live in [[Settled-Facts]]. Before answering 
 
 ## How I Work
 
-[FILL IN: bullets, first person: how you like to run your days, what you care about most.]
+(not told yet)
 
 ## Daily Routine
 
-[FILL IN: bullets: when you wake, work, rest; the busy days of the week.]
+(not told yet)
 
 ## What I Want
 
-[FILL IN: what you're building toward this year. The assistant can only weigh choices the way you would if it knows this.]
+(not told yet)
 
 ## How I Like to Work with the AI
 
@@ -166,7 +165,6 @@ When I say something is done or ask to archive a note: set `status: archived`, m
 
 - **No em-dashes in anything I'll send or post** (messages, emails, cards). They read as "an AI wrote this".
 - Messages written for me are short, warm and sound like me.
-- [FILL IN: your own writing rules, or delete this line.]
 
 ### Daily Notes
 

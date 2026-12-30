@@ -28,7 +28,7 @@ Your AI follows the full INSTALL GUIDE in `SETUP.md` with you, one step at a tim
 3. Back up the whole kit folder before any write.
 4. Keep default approval. Never choose full access or bypass permissions.
 5. Say yes if you want the agent to install Obsidian with winget on Windows or brew on Mac. Otherwise use https://obsidian.md. Choose **Open folder as vault** and select the inner `My Personal Vault` folder.
-6. Paste: `Read SETUP.md and set me up.` Then answer the interview one topic at a time.
+6. Paste: `Read SETUP.md and set me up.` No questions to answer.
 7. Ask the agent to list what is installed and working and help with anything left. See `TROUBLESHOOTING.md` if needed.
 
 ## Your first hour
@@ -46,9 +46,9 @@ Your AI follows the full INSTALL GUIDE in `SETUP.md` with you, one step at a tim
 
    > Read SETUP.md and set me up.
 
-   It checks everything, asks you some short questions about you, and fills in your notes. About ten minutes. It also asks what name you want for your assistant (the default is Penny).
+   It checks everything and sets itself up in a few minutes. It asks no questions about you. Your assistant is called Penny until you pick another name.
 4. **Open your notes in Obsidian.** Choose **Open folder as vault** and pick the `My Personal Vault` folder inside the kit. That's your assistant's memory; everything it learns shows up here.
-5. **Tell it what's on your plate (5 minutes).** At the end of setup it asks for your main plans, routines and the people and dates that matter. From then on it keeps them current.
+5. **Later, whenever you have ten minutes,** say "Ask me the questions". It asks one thing at a time, like your week, your people and your plans, and saves your answers. Skip what you like, stop when you like.
 
 After that, just talk to it. Open your AI tool in the kit folder whenever you want your assistant.
 

@@ -11,5 +11,6 @@ Your routines and the Job notes. A Job note is one note per recurring task (a we
 
 ## Notes in this folder
 - [[Jobs]]: the list of Job notes
+- [[Ask me the questions]]: the questions about me, for later
 - [[Job template]]: blank template for a new Job
 - [[Weekly review]]: the weekly check of open items, the inbox and what to archive
