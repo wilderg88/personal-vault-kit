@@ -10,6 +10,7 @@ A Job note is one note per task you do over and over. It gives the assistant the
 **Add a Job** any time you catch yourself explaining the same task twice: copy [[Job template]], fill it in (or ask the assistant to interview you for it), and add a line below.
 
 ## Job notes
+- [[Ask me the questions]]: the getting-to-know-me questions, only when I start them
 - [[Weekly review]]: once a week, goes through open items, the inbox and what to archive, and proposes the changes for your yes
 
 ## Templates

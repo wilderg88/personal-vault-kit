@@ -31,3 +31,7 @@ This kit is also a personal-life twin of a business adaptation of the same work 
 ## Changes from the business kit
 
 The business kit's customers-and-FAQ folders, vendor and marketing folders, install pack and business-specific wording are not in this kit. They are replaced by the personal folders listed above.
+
+## Changes on 2026-12-30
+
+SETUP.md no longer interviews the owner. The questions moved to the new Job note "Ask me the questions" and start only when the owner says so.

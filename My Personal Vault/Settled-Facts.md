@@ -11,9 +11,9 @@ My official answers. When I or the AI need one of these, this note is the source
 
 | Topic | Answer | Since | Notes |
 |---|---|---|---|
-| Preferred name and how I like to be addressed | [FILL IN] | [date] | |
-| Where my important papers are kept | [FILL IN: the place, never the contents] | [date] | |
-| Where my passwords are stored | [FILL IN: e.g. my password manager; never the passwords] | [date] | |
-| My usual budget approach | [FILL IN: e.g. monthly envelope, weekly check] | [date] | |
-| Who can be told about my health notes | [FILL IN: e.g. nobody without my yes] | [date] | Locked |
-| Messages the AI may send for me | [FILL IN: e.g. none; always draft first] | [date] | Locked |
+| Preferred name and how I like to be addressed | (not told yet) | | |
+| Where my important papers are kept | (not told yet) | | |
+| Where my passwords are stored | (not told yet) | | |
+| My usual budget approach | (not told yet) | | |
+| Who can be told about my health notes | (not told yet) | | Locked |
+| Messages the AI may send for me | (not told yet) | | Locked |
